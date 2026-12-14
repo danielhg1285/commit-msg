@@ -1,0 +1,12 @@
+https://github.com/odooerpdevelopers/mis-addons-public/blob/18.0/pre-commit-guide-english.md
+
+# Crear el ambiente python en el proyecto
+
+python3 -m venv venv
+source venv/bin/activate
+
+pip install -U pip setuptools wheel pre-commit
+
+
+# Navegar al repositorio local (muy importante!)
+pre-commit run --all-files --show-diff-on-failure --color=always
